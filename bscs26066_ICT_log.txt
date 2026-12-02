@@ -1,0 +1,142 @@
+ICT LAB 13 – MY WORK LOG
+
+Roll Number: BSCS26066
+
+
+--------------------------------------------------
+Task: Set up Google Colab
+
+What I did:
+I opened my lab notebook in Google Colab and started running the code.
+
+Settings:
+Python 3 and Pinecone library.
+
+Problem and fix:
+I got a ModuleNotFoundError because Pinecone was not installed. I installed it using !pip install pinecone.
+
+Result:
+The Pinecone library was installed.
+
+--------------------------------------------------
+Task: Connect to the Pinecone index
+
+What I did:
+I tried to create the index for Setup C.
+
+Settings:
+Index name: bscs26066-chunk1000
+Chunk size: 1000
+Overlap: 100
+Dimension: 1024
+
+Problem and fix:
+I got a ConflictError because the index was already created. I delete the existing index and created a new index.
+Result:
+I connected to the new index.
+
+--------------------------------------------------
+Task 10: Test the chatbot – Setup C
+
+What I did:
+I ran the chatbot code. The Gradio link opened, and I asked questions about deep learning and NLP.
+
+Settings:
+Index: bscs26066-chunk1000
+Chunk size: 1000
+Overlap: 100
+
+Problem and fix:
+The chatbot said that the PDF did not have information about my questions. I checked the index and found that its vector count was 0.
+
+Result:
+The chatbot opened, but it could not find answers because the index had no data. I still need to upload the PDF chunks and embeddings.
+
+--------------------------------------------------
+Task 10: Setup A 
+Chunk size: 200
+Overlap: 20
+Index name: [bscs26066-chunk200]
+Number of chunks: [3288]
+
+Question: [what is deep learning]
+
+Chatbot answer: [Deep learning is a subset of machine learning methods that primarily use artificial neural networks to learn from data.]
+
+
+--------------------------------------------------
+Task 10: Setup B 
+Chunk size: 500
+Overlap: 50
+Index name: [bscs26066-chunk500]
+Number of chunks: [1253]
+
+Question: [what is deep learning]
+
+Chatbot answer: [A field of study that gives computers the ability to learn without being explicitly programmed]
+
+--------------------------------------------------
+Task 10: Setup C
+Chunk size: 1000
+Overlap: 100
+Index name: bscs26066-chunk1000
+Vector count when checked: 0
+
+Question: [what is deep learning]
+
+Chatbot answer: [: Deep learning is a subset of machine learning methods that uses artificial neural networks (brain inspired algorithms) to enable computers to learn and perform tasks such as computer vision, natural language processing, and speech recognition. It focuses on building and training multi layer neural models to solve practical problems rather than pursuing general artificial intelligence.]
+
+
+--------------------------------------------------
+Task: Groq
+
+What I did: [i made account on groq and get api key.]
+
+--------------------------------------------------
+Task: Cloudflare
+
+What I did: [i made account and get api.]
+
+Settings: [i get the model for text embeddings.]
+
+Result: [text is converted to chunks.]
+
+--------------------------------------------------
+Task: GitHub
+
+What I did: [Write what you did on GitHub.]
+
+Settings: [Write your repository name, if you made one.]
+
+Problem and fix: [Write any problem and how you fixed it.]
+
+Result: [Write what worked.]
+
+--------------------------------------------------
+Task 8: System prompt
+
+What I did:
+I added instructions to tell the chatbot how to answer questions about the PDF.
+
+System prompt:
+[ you are an intelligent AI assistant.you are designed to help 
+                people on research based on uploaded pdf.you have to use this 
+                pdf as primary source.if the question is out of this provided 
+                source you donot have to answer it.only answer the questions
+                 from provided source.your provided answer should be short but 
+                 meaningful..]
+
+--------------------------------------------------
+Final comparison of A, B and C
+
+Best setup: [c.]
+
+Why:
+[the best answer is of index 1000 chunk because it has created small chunks and its answer is more accurate.]
+
+--------------------------------------------------
+
+
+
+
+⋮⋮⋮⋮
