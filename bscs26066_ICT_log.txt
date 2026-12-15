@@ -135,8 +135,70 @@ Why:
 [the best answer is of index 1000 chunk because it has created small chunks and its answer is more accurate.]
 
 --------------------------------------------------
+Frontend design with Antigravity
+
+What I did: I worked on the frontend part of my RAG-based chatbot project. The lab required the frontend files to be kept separate inside the public folder: index.html, style.css and script.js. The backend files were not supposed to be changed.
+
+Settings: Frontend files: public/index.html, public/style.css and public/script.js.
+
+Problem and fix: The main rule was to keep changes inside the public folder and not modify main.py, requirements.txt, .env or .gitignore.
+
+Result: The frontend was prepared for local testing. I checked that the design and chatbot interaction should work with the existing backend.
+
+My exact design changes made manually: [Add the three changes you personally made, if required by your instructor].
+
+Test the project locally
+
+What I did: I followed the lab instruction to run the backend and open the project locally at http://127.0.0.1:8000.
+
+Settings: Local address: http://127.0.0.1:8000.
+
+Problem and fix: The lab instructed me to refresh the page with Ctrl+Shift+R and fix any frontend issues while keeping changes inside public.
+
+Result: Local test result: [Write whether the design appeared correctly and whether the chatbot answered a question].
+
+Push the frontend files to GitHub
+
+What I did: I used my GitHub repository as the source for deployment on Vercel.
+
+Settings: The Vercel project shown in my dashboard was named bscs26066-ict-project-lab-13.
+
+Problem and fix: The lab required checking git status, confirming that only public/ files had changed, and making sure .env and .venv were not included. The required commands were git add public, git commit -m "Lab 15: frontend design", and git push.
+
+Result: Vercel was able to connect to the GitHub repository and create a deployment.
+
+Create and configure the Vercel project
+
+What I did: I opened Vercel, chose to import a Git repository, installed/authorized the GitHub integration, and imported my project.
+
+Settings: Vercel project: bscs26066-ict-project-lab-13. The lab configuration required the FastAPI framework preset, root directory ./, and default build settings.
+
+Problem and fix: At first, I needed help finding the Environment Variables page. I opened Project Settings and then navigated to Environment Variables from the project sidebar.
+
+Result: The project was imported and Vercel created a deployment. The deployment page showed the status Building when I last checked it.
+
+Task 8: Environment variables
+
+What I did: I opened the Environment Variables page in Vercel. The page initially showed that no environment variables had been added.
+
+Settings: The five required variable names are GROQ_API_KEY, PINECONE_API_KEY, INDEX_NAME, CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN. Their values must be copied from my local .env file without quotation marks.
+
+Problem and fix: I had to locate the correct Environment Variables page in the Vercel project sidebar. I found the page successfully.
+
+Result: Completion of adding all five values is not confirmed in the screenshots recorded here. I must check that all five are saved before relying on the deployment. I must never upload or share my .env file or expose the API keys.
+
+Task 9: Deploy
+
+What I did: I started a deployment from Vercel.
+
+Settings: Vercel deployment status shown in my screenshot: Building.
+
+Problem and fix: The deployment was still building when I captured the screenshot, so the final build result was not yet confirmed.
+
+Result: Vercel created the deployment. I still need to confirm that its final status becomes Ready. If I add or change environment variables, I must redeploy for those changes to take effect.
+
+Task 10: Test the live chatbot
+
+What I did: The lab requires opening the live Vercel domain and asking the chatbot a question, then trying a follow-up question.
 
 
-
-
-⋮⋮⋮⋮
